@@ -1,5 +1,7 @@
 from random import randint
 
+# jackson added code
+
 board = []
 size = 5
 
